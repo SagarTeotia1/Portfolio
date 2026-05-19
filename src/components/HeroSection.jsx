@@ -113,7 +113,7 @@ export default function HeroSection() {
               textTransform: 'uppercase',
             }}
           >
-            Currently Building · Open to Opportunities
+            Currently Building & Learning · Open to Opportunities
           </span>
         </div>
 
@@ -189,9 +189,9 @@ export default function HeroSection() {
             style={{ marginBottom: '22px' }}
           >
             {[
-              '20 years old. Still in college. Already shipped.',
+              '20 years old. Still in college. Learning and shipping.',
               'Built for governments. Scaled for a 15M+ follower production house.',
-              'Started with Scratch games at 13. Never stopped building.',
+              'Started with Scratch at 13. Never stopped learning. Never stopped building.',
             ].map((line, i) => (
               <motion.p
                 key={i}

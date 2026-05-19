@@ -76,6 +76,16 @@ const groups = [
       { name: 'Jira', level: 'Intermediate' },
     ],
   },
+  {
+    category: 'Currently Exploring',
+    skills: [
+      { name: 'Compiler Design', level: 'Learning' },
+      { name: 'OS Internals', level: 'Learning' },
+      { name: 'LLM Fine-tuning', level: 'Learning' },
+      { name: 'Rust', level: 'Learning' },
+      { name: 'WebAssembly', level: 'Learning' },
+    ],
+  },
 ];
 
 export default function TechStack() {
@@ -176,9 +186,21 @@ export default function TechStack() {
                       fontFamily: 'Space Grotesk, sans-serif',
                       fontWeight: '600',
                       fontSize: '0.78rem',
-                      color: skill.level === 'Advanced' ? '#FAF8F2' : 'rgba(250,248,242,0.42)',
-                      background: skill.level === 'Advanced' ? 'rgba(196,149,106,0.12)' : 'transparent',
-                      border: `1px solid ${skill.level === 'Advanced' ? 'rgba(196,149,106,0.35)' : 'rgba(250,248,242,0.1)'}`,
+                      color: skill.level === 'Advanced'
+                        ? '#FAF8F2'
+                        : skill.level === 'Learning'
+                          ? '#C4956A'
+                          : 'rgba(250,248,242,0.42)',
+                      background: skill.level === 'Advanced'
+                        ? 'rgba(196,149,106,0.12)'
+                        : skill.level === 'Learning'
+                          ? 'rgba(196,149,106,0.06)'
+                          : 'transparent',
+                      border: skill.level === 'Advanced'
+                        ? '1px solid rgba(196,149,106,0.35)'
+                        : skill.level === 'Learning'
+                          ? '1px dashed rgba(196,149,106,0.45)'
+                          : '1px solid rgba(250,248,242,0.1)',
                       padding: '4px 10px',
                       letterSpacing: '0.01em',
                     }}

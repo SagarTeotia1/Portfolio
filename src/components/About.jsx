@@ -72,8 +72,8 @@ export default function About() {
               maxWidth: '900px',
             }}
           >
-            At 20, I've built systems that governments use, platforms that reach{' '}
-            <span style={{ color: '#8B6244' }}>200 million people</span>, and products that started
+            At 20, I've built AI systems governments deploy, streaming infrastructure powering{' '}
+            <span style={{ color: '#8B6244' }}>200M+ monthly views</span>, and products that started
             as ideas at{' '}
             <span
               style={{
@@ -158,7 +158,8 @@ export default function About() {
             >
               ₹35L+ in grants and awards. But more than numbers — I've learned how to take ideas
               from zero to something that actually works under real pressure. I've stayed when systems
-              broke. Fixed. Kept going.
+              broke. Fixed. Kept going. The learning never stops — every system I've shipped has
+              taught me something the next one depends on.
             </p>
           </motion.div>
 
@@ -172,6 +173,7 @@ export default function About() {
             {[
               { label: 'Open to', value: 'Great Opportunities' },
               { label: 'Studying', value: 'B.Tech CSE, MAIT · 2023–2027' },
+              { label: 'Learning', value: 'Compilers · OS Internals · LLM Fine-tuning · System Design at Scale' },
             ].map((fact, i) => (
               <motion.div
                 key={i}
