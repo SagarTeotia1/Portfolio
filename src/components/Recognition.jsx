@@ -3,6 +3,9 @@ import { motion, useInView, animate, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import { awards } from '../data/caseStudies';
 
+const isPointerDevice = () =>
+  typeof window !== 'undefined' && window.matchMedia('(hover: hover)').matches;
+
 function Counter({ to, prefix = '', suffix = '', duration = 1.6 }) {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-60px' });
@@ -25,15 +28,13 @@ function AwardCard({ award, i }) {
   const navigate = useNavigate();
   const [hovered, setHovered] = useState(false);
   const hasImages = award.images && award.images.length > 0;
+  const canHover = isPointerDevice();
   const preloaded = useRef(false);
 
   const preloadImages = () => {
     if (preloaded.current || !hasImages) return;
     preloaded.current = true;
-    award.images.forEach((src) => {
-      const img = new window.Image();
-      img.src = src;
-    });
+    award.images.forEach((src) => { const img = new window.Image(); img.src = src; });
   };
 
   return (
@@ -42,17 +43,14 @@ function AwardCard({ award, i }) {
       whileInView={{ opacity: 1, x: 0, y: 0 }}
       transition={{ duration: 0.6, delay: i * 0.08, ease: [0.16, 1, 0.3, 1] }}
       viewport={{ once: true, margin: '200px' }}
-      onViewportEnter={preloadImages}
+      onViewportEnter={canHover ? preloadImages : undefined}
       className="brutal-card"
-      onMouseEnter={() => { preloadImages(); setHovered(true); }}
-      onMouseLeave={() => setHovered(false)}
+      onMouseEnter={canHover ? () => { preloadImages(); setHovered(true); } : undefined}
+      onMouseLeave={canHover ? () => setHovered(false) : undefined}
       onClick={() => navigate(`/case/${award.slug}`)}
-      style={{
-        background: award.bg, padding: '28px',
-        position: 'relative', overflow: 'hidden', cursor: 'pointer',
-      }}
+      style={{ background: award.bg, padding: '28px', position: 'relative', overflow: 'hidden', cursor: 'pointer' }}
     >
-      <motion.div animate={{ opacity: hovered && hasImages ? 0.1 : 1 }} transition={{ duration: 0.2 }}>
+      <motion.div animate={{ opacity: canHover && hovered && hasImages ? 0.1 : 1 }} transition={{ duration: 0.2 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '16px' }}>
           <span style={{ fontFamily: 'Space Mono, monospace', fontSize: '0.68rem', color: '#8B6244', fontWeight: '700' }}>
             {award.num}
@@ -78,56 +76,43 @@ function AwardCard({ award, i }) {
         </div>
       </motion.div>
 
-      {/* Hover image preview */}
-      <AnimatePresence>
-        {hovered && hasImages && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.2 }}
-            style={{
-              position: 'absolute', inset: 0, background: 'rgba(10,10,10,0.92)',
-              display: 'flex', flexDirection: 'column', alignItems: 'center',
-              justifyContent: 'center', gap: '14px', padding: '20px',
-            }}
-          >
-            <div style={{ display: 'flex', gap: '10px', justifyContent: 'center', alignItems: 'center' }}>
-              {award.images.slice(0, 2).map((src, idx) => (
-                <motion.img
-                  key={src} src={src} alt=""
-                  initial={{ opacity: 0, y: 24, rotate: idx === 0 ? -6 : 6 }}
-                  animate={{ opacity: 1, y: 0, rotate: idx === 0 ? -3 : 3 }}
-                  transition={{ duration: 0.32, delay: idx * 0.07, ease: [0.16, 1, 0.3, 1] }}
-                  style={{
-                    width: award.images.length === 1 ? '72%' : '46%',
-                    height: '130px', objectFit: 'cover',
-                    border: '3px solid #FAF8F2', boxShadow: '4px 4px 0 rgba(0,0,0,0.5)',
-                  }}
-                />
-              ))}
-            </div>
+      {canHover && (
+        <AnimatePresence>
+          {hovered && hasImages && (
             <motion.div
-              initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.18 }}
-              style={{ color: '#FAF8F2', fontFamily: 'Space Grotesk, sans-serif', fontSize: '0.7rem', fontWeight: '700', letterSpacing: '0.12em', textTransform: 'uppercase' }}
+              initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
+              transition={{ duration: 0.2 }}
+              style={{ position: 'absolute', inset: 0, background: 'rgba(10,10,10,0.92)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '14px', padding: '20px' }}
+            >
+              <div style={{ display: 'flex', gap: '10px', justifyContent: 'center', alignItems: 'center' }}>
+                {award.images.slice(0, 2).map((src, idx) => (
+                  <motion.img
+                    key={src} src={src} alt=""
+                    initial={{ opacity: 0, y: 24, rotate: idx === 0 ? -6 : 6 }}
+                    animate={{ opacity: 1, y: 0, rotate: idx === 0 ? -3 : 3 }}
+                    transition={{ duration: 0.32, delay: idx * 0.07, ease: [0.16, 1, 0.3, 1] }}
+                    style={{ width: award.images.length === 1 ? '72%' : '46%', height: '130px', objectFit: 'cover', border: '3px solid #FAF8F2', boxShadow: '4px 4px 0 rgba(0,0,0,0.5)' }}
+                  />
+                ))}
+              </div>
+              <motion.div
+                initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.18 }}
+                style={{ color: '#FAF8F2', fontFamily: 'Space Grotesk, sans-serif', fontSize: '0.7rem', fontWeight: '700', letterSpacing: '0.12em', textTransform: 'uppercase' }}
+              >
+                View Case Study →
+              </motion.div>
+            </motion.div>
+          )}
+          {hovered && !hasImages && (
+            <motion.div
+              initial={{ opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }}
+              style={{ position: 'absolute', bottom: '12px', right: '12px', background: '#1A1A1A', color: '#FAF8F2', padding: '4px 10px', fontFamily: 'Space Grotesk, sans-serif', fontSize: '0.62rem', fontWeight: '700', letterSpacing: '0.08em' }}
             >
               View Case Study →
             </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-
-      <AnimatePresence>
-        {hovered && !hasImages && (
-          <motion.div
-            initial={{ opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }}
-            style={{ position: 'absolute', bottom: '12px', right: '12px', background: '#1A1A1A', color: '#FAF8F2', padding: '4px 10px', fontFamily: 'Space Grotesk, sans-serif', fontSize: '0.62rem', fontWeight: '700', letterSpacing: '0.08em' }}
-          >
-            View Case Study →
-          </motion.div>
-        )}
-      </AnimatePresence>
+          )}
+        </AnimatePresence>
+      )}
     </motion.div>
   );
 }
@@ -136,26 +121,23 @@ function FeaturedHoverCard() {
   const navigate = useNavigate();
   const award = awards[0];
   const [hovered, setHovered] = useState(false);
+  const canHover = isPointerDevice();
   const preloaded = useRef(false);
 
   useEffect(() => {
-    // Preload WGS images immediately on mount — featured card always visible
-    if (preloaded.current || !award.images?.length) return;
+    if (!canHover || preloaded.current || !award.images?.length) return;
     preloaded.current = true;
-    award.images.forEach((src) => {
-      const img = new window.Image();
-      img.src = src;
-    });
+    award.images.forEach((src) => { const img = new window.Image(); img.src = src; });
   }, []);
 
   return (
     <div
-      onMouseEnter={() => setHovered(true)}
-      onMouseLeave={() => setHovered(false)}
+      onMouseEnter={canHover ? () => setHovered(true) : undefined}
+      onMouseLeave={canHover ? () => setHovered(false) : undefined}
       onClick={() => navigate(`/case/${award.slug}`)}
       style={{ cursor: 'pointer', position: 'relative' }}
     >
-      <motion.div animate={{ opacity: hovered ? 0.08 : 1 }} transition={{ duration: 0.22 }}>
+      <motion.div animate={{ opacity: canHover && hovered ? 0.08 : 1 }} transition={{ duration: 0.22 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '16px' }}>
           <div style={{ display: 'flex', gap: '16px', alignItems: 'center', flexWrap: 'wrap' }}>
             <span style={{ fontFamily: 'Space Mono, monospace', fontSize: '0.68rem', color: '#C4956A', fontWeight: '700', letterSpacing: '0.12em' }}>01</span>
@@ -179,31 +161,33 @@ function FeaturedHoverCard() {
         </div>
       </motion.div>
 
-      <AnimatePresence>
-        {hovered && (
-          <motion.div
-            initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
-            transition={{ duration: 0.2 }}
-            style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '12px', flexWrap: 'wrap' }}
-          >
-            {award.images.slice(0, 3).map((src, idx) => (
-              <motion.img
-                key={src} src={src} alt=""
-                initial={{ opacity: 0, y: 30, rotate: [-4, 2, -2][idx] }}
-                animate={{ opacity: 1, y: 0, rotate: [-4, 2, -2][idx] }}
-                transition={{ duration: 0.35, delay: idx * 0.08, ease: [0.16, 1, 0.3, 1] }}
-                style={{ height: '180px', width: idx === 1 ? '280px' : '160px', objectFit: 'cover', border: '3px solid #FAF8F2', boxShadow: '5px 5px 0 rgba(0,0,0,0.4)' }}
-              />
-            ))}
+      {canHover && (
+        <AnimatePresence>
+          {hovered && (
             <motion.div
-              initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.28 }}
-              style={{ position: 'absolute', bottom: '20px', left: '50%', transform: 'translateX(-50%)', color: '#FAF8F2', fontFamily: 'Space Grotesk, sans-serif', fontSize: '0.72rem', fontWeight: '700', letterSpacing: '0.12em', textTransform: 'uppercase', whiteSpace: 'nowrap' }}
+              initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
+              transition={{ duration: 0.2 }}
+              style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '12px', flexWrap: 'wrap' }}
             >
-              View Case Study →
+              {award.images.slice(0, 3).map((src, idx) => (
+                <motion.img
+                  key={src} src={src} alt=""
+                  initial={{ opacity: 0, y: 30, rotate: [-4, 2, -2][idx] }}
+                  animate={{ opacity: 1, y: 0, rotate: [-4, 2, -2][idx] }}
+                  transition={{ duration: 0.35, delay: idx * 0.08, ease: [0.16, 1, 0.3, 1] }}
+                  style={{ height: '180px', width: idx === 1 ? '280px' : '160px', objectFit: 'cover', border: '3px solid #FAF8F2', boxShadow: '5px 5px 0 rgba(0,0,0,0.4)' }}
+                />
+              ))}
+              <motion.div
+                initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.28 }}
+                style={{ position: 'absolute', bottom: '20px', left: '50%', transform: 'translateX(-50%)', color: '#FAF8F2', fontFamily: 'Space Grotesk, sans-serif', fontSize: '0.72rem', fontWeight: '700', letterSpacing: '0.12em', textTransform: 'uppercase', whiteSpace: 'nowrap' }}
+              >
+                View Case Study →
+              </motion.div>
             </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+          )}
+        </AnimatePresence>
+      )}
     </div>
   );
 }
