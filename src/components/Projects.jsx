@@ -483,7 +483,7 @@ export default function Projects() {
         overflow: 'hidden',
       }}
     >
-      <div className="section-ghost-num">04</div>
+      <div className="section-ghost-num">05</div>
 
       <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 24px', position: 'relative', zIndex: 1 }}>
         {/* Header */}
@@ -494,7 +494,7 @@ export default function Projects() {
           viewport={{ once: true }}
           style={{ marginBottom: '72px' }}
         >
-          <span className="section-label">04 / Projects</span>
+          <span className="section-label">05 / Projects</span>
           <h2
             style={{
               fontFamily: 'Space Grotesk, sans-serif',

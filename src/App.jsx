@@ -13,7 +13,7 @@ import TechStack from './components/TechStack';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import CaseStudyPage from './pages/CaseStudyPage';
-import FounderVentures from './components/FounderVentures';
+// import FounderVentures from './components/FounderVentures';
 
 function Portfolio() {
   return (
@@ -26,7 +26,7 @@ function Portfolio() {
       <KafkaBreak />
       <Recognition />
       <Marquee dark />
-      <FounderVentures />
+      {/* <FounderVentures /> */}
       <Experience />
       <Projects />
       <TechStack />

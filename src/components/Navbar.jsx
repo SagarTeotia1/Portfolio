@@ -44,18 +44,17 @@ export default function Navbar() {
         }}
       >
         {/* Logo */}
-        <a href="#home">
-          <span
+        <a href="#home" style={{ display: 'flex', alignItems: 'center' }}>
+          <img
+            src="/ST.png"
+            alt="Sagar Teotia"
             style={{
-              fontFamily: 'Space Grotesk, sans-serif',
-              fontWeight: '800',
-              fontSize: '1.3rem',
-              color: '#1A1A1A',
-              letterSpacing: '-0.03em',
+              height: '38px',
+              width: 'auto',
+              display: 'block',
+              objectFit: 'contain',
             }}
-          >
-            ST<span style={{ color: '#8B6244' }}>.</span>
-          </span>
+          />
         </a>
 
         {/* Desktop nav */}

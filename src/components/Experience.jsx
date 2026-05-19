@@ -73,7 +73,7 @@ export default function Experience() {
       }}
     >
       {/* Ghost number */}
-      <div className="section-ghost-num">03</div>
+      <div className="section-ghost-num">04</div>
 
       <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 24px', position: 'relative', zIndex: 1 }}>
         {/* Header */}
@@ -84,7 +84,7 @@ export default function Experience() {
           viewport={{ once: true }}
           style={{ marginBottom: '72px' }}
         >
-          <span className="section-label">03 / Experience</span>
+          <span className="section-label">04 / Experience</span>
           <h2
             style={{
               fontFamily: 'Space Grotesk, sans-serif',

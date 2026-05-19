@@ -18,6 +18,15 @@ export default function CaseStudyPage() {
     window.scrollTo(0, 0);
   }, [slug, data]);
 
+  // Preload all images for this case study as soon as data is available
+  useEffect(() => {
+    if (!data?.images?.length) return;
+    data.images.forEach((src) => {
+      const img = new window.Image();
+      img.src = src;
+    });
+  }, [data]);
+
   useEffect(() => {
     if (!data?.images?.length) return;
     const handler = (e) => {
@@ -120,6 +129,8 @@ export default function CaseStudyPage() {
                 key={imgIdx}
                 src={data.images[imgIdx]}
                 alt=""
+                fetchPriority="high"
+                loading="eager"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}

@@ -25,15 +25,26 @@ function AwardCard({ award, i }) {
   const navigate = useNavigate();
   const [hovered, setHovered] = useState(false);
   const hasImages = award.images && award.images.length > 0;
+  const preloaded = useRef(false);
+
+  const preloadImages = () => {
+    if (preloaded.current || !hasImages) return;
+    preloaded.current = true;
+    award.images.forEach((src) => {
+      const img = new window.Image();
+      img.src = src;
+    });
+  };
 
   return (
     <motion.div
       initial={{ opacity: 0, x: i % 2 === 0 ? -20 : 20, y: 20 }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
       transition={{ duration: 0.6, delay: i * 0.08, ease: [0.16, 1, 0.3, 1] }}
-      viewport={{ once: true }}
+      viewport={{ once: true, margin: '200px' }}
+      onViewportEnter={preloadImages}
       className="brutal-card"
-      onMouseEnter={() => setHovered(true)}
+      onMouseEnter={() => { preloadImages(); setHovered(true); }}
       onMouseLeave={() => setHovered(false)}
       onClick={() => navigate(`/case/${award.slug}`)}
       style={{
@@ -125,6 +136,17 @@ function FeaturedHoverCard() {
   const navigate = useNavigate();
   const award = awards[0];
   const [hovered, setHovered] = useState(false);
+  const preloaded = useRef(false);
+
+  useEffect(() => {
+    // Preload WGS images immediately on mount — featured card always visible
+    if (preloaded.current || !award.images?.length) return;
+    preloaded.current = true;
+    award.images.forEach((src) => {
+      const img = new window.Image();
+      img.src = src;
+    });
+  }, []);
 
   return (
     <div

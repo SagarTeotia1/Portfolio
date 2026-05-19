@@ -26,6 +26,13 @@
     <!-- ═══════════════════════════════════════════════
          FONTS & PERFORMANCE
     ═══════════════════════════════════════════════ -->
+    <!-- CDN preconnect — eliminates TCP+TLS handshake on first image request -->
+    <link rel="preconnect" href="https://pub-ef0d64d4483442089d9334d9dc46aff9.r2.dev" crossorigin />
+    <link rel="dns-prefetch" href="https://pub-ef0d64d4483442089d9334d9dc46aff9.r2.dev" />
+    <!-- Preload the WGS Dubai trophy image — first thing visible on Recognition section -->
+    <link rel="preload" as="image" href="https://pub-ef0d64d4483442089d9334d9dc46aff9.r2.dev/portfolio/Dubai/ME_HOLDING_WGS_TROPHY.jpg" fetchpriority="high" />
+    <link rel="preload" as="image" href="https://pub-ef0d64d4483442089d9334d9dc46aff9.r2.dev/portfolio/SIH2023/HACK_WINNING.jpg" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" />
