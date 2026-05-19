@@ -72,7 +72,7 @@ export default function About() {
               maxWidth: '900px',
             }}
           >
-            At 20, I've built AI systems governments deploy, streaming infrastructure powering{' '}
+            At 20, I've built AI systems governments uses, streaming infrastructure powering{' '}
             <span style={{ color: '#8B6244' }}>200M+ monthly views</span>, and products that started
             as ideas at{' '}
             <span
@@ -173,7 +173,6 @@ export default function About() {
             {[
               { label: 'Open to', value: 'Great Opportunities' },
               { label: 'Studying', value: 'B.Tech CSE, MAIT · 2023–2027' },
-              { label: 'Learning', value: 'Compilers · OS Internals · LLM Fine-tuning · System Design at Scale' },
             ].map((fact, i) => (
               <motion.div
                 key={i}

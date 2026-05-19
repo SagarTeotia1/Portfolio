@@ -250,7 +250,7 @@ export default function TechStack() {
                 letterSpacing: '0.04em',
               }}
             >
-              Full-time · Contract · Remote
+              Great Opportunities
             </p>
           </div>
           <a

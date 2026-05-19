@@ -99,8 +99,8 @@ export default function Contact() {
                 },
                 {
                   label: 'LinkedIn',
-                  value: 'linkedin.com/in/sagarteotia',
-                  href: 'https://linkedin.com/in/sagarteotia',
+                  value: 'linkedin.com/in/sagar1teotia',
+                  href: 'https://www.linkedin.com/in/sagar1teotia/',
                 },
               ].map((item, i) => (
                 <motion.a

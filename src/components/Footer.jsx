@@ -70,7 +70,7 @@ export default function Footer() {
                 label: 'Connect',
                 links: [
                   { name: 'GitHub', href: 'https://github.com/SagarTeotia1' },
-                  { name: 'LinkedIn', href: 'https://linkedin.com/in/sagarteotia' },
+                  { name: 'LinkedIn', href: 'https://www.linkedin.com/in/sagar1teotia/' },
                   { name: 'Email', href: 'mailto:sagar1teotia@gmail.com' },
                 ],
               },
