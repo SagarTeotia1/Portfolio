@@ -13,6 +13,7 @@ import TechStack from './components/TechStack';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import CaseStudyPage from './pages/CaseStudyPage';
+import PreloadImages from './components/PreloadImages';
 // import FounderVentures from './components/FounderVentures';
 
 function Portfolio() {
@@ -38,9 +39,12 @@ function Portfolio() {
 
 export default function App() {
   return (
-    <Routes>
-      <Route path="/" element={<Portfolio />} />
-      <Route path="/case/:slug" element={<CaseStudyPage />} />
-    </Routes>
+    <>
+      <PreloadImages />
+      <Routes>
+        <Route path="/" element={<Portfolio />} />
+        <Route path="/case/:slug" element={<CaseStudyPage />} />
+      </Routes>
+    </>
   );
 }
