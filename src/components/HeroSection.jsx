@@ -21,7 +21,7 @@ function Counter({ to, suffix = '', prefix = '', duration = 1.6 }) {
 }
 
 /* ── Name line — slides from a direction ─────────── */
-function NameLine({ text, color, fromX, delay }) {
+function NameLine({ text, color, fromX, delay, outlined }) {
   return (
     <div style={{ overflow: 'hidden', lineHeight: 1 }}>
       <motion.div
@@ -29,7 +29,12 @@ function NameLine({ text, color, fromX, delay }) {
         animate={{ x: 0 }}
         transition={{ duration: 1.05, delay, ease: [0.16, 1, 0.3, 1] }}
         className="hero-name"
-        style={{ color, display: 'block' }}
+        style={{
+          color: outlined ? 'transparent' : color,
+          display: 'block',
+          WebkitTextStroke: outlined ? '2.5px #8B6244' : undefined,
+          textStroke: outlined ? '2.5px #8B6244' : undefined,
+        }}
       >
         {text}
       </motion.div>
@@ -129,7 +134,7 @@ export default function HeroSection() {
           {/* Name */}
           <div style={{ marginBottom: '14px' }}>
             <NameLine text="SAGAR"  color="#1A1A1A" fromX="-110%" delay={0.18} />
-            <NameLine text="TEOTIA" color="#8B6244" fromX="110%"  delay={0.3}  />
+            <NameLine text="TEOTIA" color="#8B6244" fromX="110%"  delay={0.3} />
           </div>
 
           {/* Animated rule — wipes right */}
@@ -181,36 +186,45 @@ export default function HeroSection() {
             </span>
           </motion.p>
 
-          {/* Glimpse */}
+          {/* Story arc */}
           <motion.div
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.85 }}
             style={{ marginBottom: '22px' }}
           >
-            {[
-              '20 years old. Still in college. Learning and shipping.',
-              'Built for governments. Scaled for a 15M+ follower production house.',
-              'Started with Scratch at 13. Never stopped learning. Never stopped building.',
-            ].map((line, i) => (
-              <motion.p
-                key={i}
-                initial={{ opacity: 0, x: -12 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.5, delay: 0.88 + i * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                style={{
-                  fontFamily: 'Space Grotesk, sans-serif',
-                  fontSize: i === 0 ? '0.88rem' : '0.78rem',
-                  fontWeight: i === 0 ? '700' : '500',
-                  color: i === 0 ? '#1A1A1A' : '#3D2B1F',
-                  opacity: i === 0 ? 1 : 0.65,
-                  margin: '0 0 4px',
-                  lineHeight: '1.5',
-                }}
-              >
-                {line}
-              </motion.p>
-            ))}
+            <motion.p
+              initial={{ opacity: 0, x: -12 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.5, delay: 0.88, ease: [0.16, 1, 0.3, 1] }}
+              style={{
+                fontFamily: 'Space Grotesk, sans-serif',
+                fontSize: '0.92rem',
+                fontWeight: '700',
+                color: '#1A1A1A',
+                margin: '0 0 5px',
+                lineHeight: '1.5',
+              }}
+            >
+              Started building games at 13. Awarded in Dubai at 19 for deployed AI systems.
+            </motion.p>
+            <motion.p
+              initial={{ opacity: 0, x: -12 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.5, delay: 0.98, ease: [0.16, 1, 0.3, 1] }}
+              style={{
+                fontFamily: 'Space Mono, monospace',
+                fontSize: '0.72rem',
+                fontWeight: '400',
+                color: '#3D2B1F',
+                opacity: 0.7,
+                margin: 0,
+                lineHeight: '1.55',
+                letterSpacing: '0.02em',
+              }}
+            >
+              Still in college, already shipping AI infrastructure and products with governments and companies worldwide.
+            </motion.p>
           </motion.div>
 
           {/* CTAs */}
