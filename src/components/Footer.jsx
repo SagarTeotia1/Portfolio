@@ -49,8 +49,8 @@ export default function Footer() {
                 maxWidth: '260px',
               }}
             >
-              "I am a cage, in search of a bird."
-              <br />— Franz Kafka
+              "Paths are made by walking."
+              <br />— Antonio Machado
             </p>
           </div>
 
@@ -133,7 +133,7 @@ export default function Footer() {
               margin: 0,
             }}
           >
-            © {new Date().getFullYear()} Sagar Teotia. Still searching.
+            © {new Date().getFullYear()} Sagar Teotia. Still walking.
           </p>
         </div>
       </div>

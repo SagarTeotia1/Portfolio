@@ -41,9 +41,9 @@ export default function Contact() {
               lineHeight: '1.05',
             }}
           >
-            Still searching
+            Still walking,
             <br />
-            <span style={{ color: '#8B6244' }}>for the bird.</span>
+            <span style={{ color: '#8B6244' }}>still building.</span>
           </h2>
           <p
             style={{
@@ -196,7 +196,7 @@ export default function Contact() {
                     fontStyle: 'italic',
                   }}
                 >
-                  The cage found a signal. I'll be in touch.
+                  Path found. I'll be in touch.
                 </p>
               </motion.div>
             ) : (

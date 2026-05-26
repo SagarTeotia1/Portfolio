@@ -15,7 +15,7 @@ const galleryItems = [
     src: `${CDN}/Dubai_main_award_pic.jpg`,
     category: 'Award',
     caption: 'World Government Summit 2025 — Award Ceremony',
-    meta: 'Global Best M-Gov Bronze · ACCESSWAY · Age 20',
+    meta: 'Global Best M-Gov Bronze · ACCESSWAY · Age 19',
     size: 'large',
   },
   {

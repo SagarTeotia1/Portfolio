@@ -4,19 +4,19 @@ import { motion, AnimatePresence } from 'framer-motion';
 const experiences = [
   {
     num: '01',
-    role: 'Chief Technology Officer',
+    role: 'Founding Engineer',
     company: 'Micro Kahani PVT LTD',
     period: 'Dec 2025 – Present',
     tag: 'Current',
     tagBg: '#8B6244',
     points: [
       'Built and launched a scalable OTT micro-drama app on Google Play Store and App Store for production house Digital Kalakaar (15M+ followers)',
-      'Designed high-performance backend and streaming systems supporting 200K+ content views',
+      'Designed high-performance backend and streaming systems — platform serves Digital Kalakaar, a studio with 15M+ followers and 200M+ monthly views',
       'Developed content ingestion pipelines, creator/admin tooling, and analytics systems to support rapid scaling',
       'Architected media infrastructure with HLS streaming and adaptive bitrate optimization for reliable playback across varying network conditions',
     ],
     stack: ['Node.js', 'Redis', 'HLS', 'Cloud Storage', 'TypeScript'],
-    highlight: '15M+ Followers · 200K+ Content Views',
+    highlight: '15M+ Followers · 200M+ Monthly Views (Digital Kalakaar)',
     isCurrent: true,
   },
   {

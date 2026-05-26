@@ -31,7 +31,7 @@ export default function KafkaBreak() {
           pointerEvents: 'none',
         }}
       >
-        KAFKA
+        WALKING
       </div>
 
       <div style={{ maxWidth: '1280px', margin: '0 auto', position: 'relative', zIndex: 1 }}>
@@ -50,7 +50,7 @@ export default function KafkaBreak() {
             maxWidth: '800px',
           }}
         >
-          "I am a cage, in search of a bird."
+          "Paths are made by walking."
         </motion.p>
         <motion.p
           initial={{ opacity: 0 }}
@@ -67,7 +67,7 @@ export default function KafkaBreak() {
             margin: 0,
           }}
         >
-          — Franz Kafka · The line that keeps me building
+          — Antonio Machado · The line that keeps me building
         </motion.p>
       </div>
     </section>

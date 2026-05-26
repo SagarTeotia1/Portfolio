@@ -3,6 +3,11 @@ import { motion } from 'framer-motion';
 
 const timeline = [
   {
+    year: '2018',
+    title: 'The Beginning',
+    desc: 'Started building games at 13. First lines of code became the first shipped products. Never stopped.',
+  },
+  {
     year: '2023',
     title: 'The Spark',
     desc: 'Smart India Hackathon National Winner. ₹2.7M in government funding. The idea becomes a system.',
@@ -72,7 +77,7 @@ export default function About() {
               maxWidth: '900px',
             }}
           >
-            At 20, I've built AI systems governments uses, streaming infrastructure powering{' '}
+            At 21, I've built AI systems governments use, streaming infrastructure powering{' '}
             <span style={{ color: '#8B6244' }}>200M+ monthly views</span>, and products that started
             as ideas at{' '}
             <span
@@ -171,7 +176,7 @@ export default function About() {
             viewport={{ once: true }}
           >
             {[
-              { label: 'Open to', value: 'Great Opportunities' },
+              { label: 'Open to', value: 'Internships · Founding-team roles · AI / Systems projects' },
               { label: 'Studying', value: 'B.Tech CSE, MAIT · 2023–2027' },
             ].map((fact, i) => (
               <motion.div

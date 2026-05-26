@@ -9,7 +9,7 @@ const items = [
   'NDRF Production Deployment',
   'IIT Delhi · 1st Runner-Up',
   'Scale+91 · Top 3 / 5000+',
-  'Age 20 · Still Building',
+  'Age 21 · Still Building',
 ];
 
 export default function Marquee({ dark = false }) {
