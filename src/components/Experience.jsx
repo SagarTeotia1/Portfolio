@@ -11,12 +11,12 @@ const experiences = [
     tagBg: '#8B6244',
     points: [
       'Built and launched a scalable OTT micro-drama app on Google Play Store and App Store for production house Digital Kalakaar (15M+ followers)',
-      'Designed high-performance backend and streaming systems — platform serves Digital Kalakaar, a studio with 15M+ followers and 200M+ monthly views',
+      'Designed high-performance backend and streaming systems — platform serves Digital Kalakaar, a studio with 15M+ followers and 200K+ content views',
       'Developed content ingestion pipelines, creator/admin tooling, and analytics systems to support rapid scaling',
       'Architected media infrastructure with HLS streaming and adaptive bitrate optimization for reliable playback across varying network conditions',
     ],
     stack: ['Node.js', 'Redis', 'HLS', 'Cloud Storage', 'TypeScript'],
-    highlight: '15M+ Followers · 200M+ Monthly Views (Digital Kalakaar)',
+    highlight: '15M+ Followers · 200K+ Content Views (Digital Kalakaar)',
     isCurrent: true,
   },
   {
@@ -24,7 +24,7 @@ const experiences = [
     role: 'Project Lead',
     company: 'NDRF — Ministry of Home Affairs, Govt. of India',
     period: 'Dec 2023 – Dec 2025',
-    tag: '₹2.7M Funded',
+    tag: '₹24L Funded',
     tagBg: '#1A1A1A',
     points: [
       'Designed and deployed an AI-powered VR disaster-response training platform used by the National Disaster Response Force (NDRF)',
@@ -33,7 +33,7 @@ const experiences = [
       'Reduced training setup time by 40% through system design and automation improvements',
     ],
     stack: ['Node.js', 'Kafka', 'Redis', 'PostgreSQL', 'VR', 'Microservices', 'AI/ML'],
-    highlight: '₹2.7M Govt. Funding · NDRF Deployment · 40% Faster Setup',
+    highlight: '₹24L Govt. Funding · NDRF Deployment · 40% Faster Setup',
     isCurrent: false,
   },
   {

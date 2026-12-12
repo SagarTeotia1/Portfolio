@@ -10,7 +10,7 @@ const timeline = [
   {
     year: '2023',
     title: 'The Spark',
-    desc: 'Smart India Hackathon National Winner. ₹2.7M in government funding. The idea becomes a system.',
+    desc: 'Smart India Hackathon National Winner. ₹24L in government funding. The idea becomes a system.',
   },
   {
     year: '2024',
@@ -20,7 +20,7 @@ const timeline = [
   {
     year: '2025',
     title: 'The Stage',
-    desc: 'World Government Summit. Honored by the Vice President of UAE. MicroKahani launched — 200M+ monthly views.',
+    desc: 'World Government Summit. Honored by the Vice President of UAE. MicroKahani launched — 200K+ content views.',
   },
 ];
 
@@ -78,7 +78,7 @@ export default function About() {
             }}
           >
             At 21, I've built AI systems governments use, streaming infrastructure powering{' '}
-            <span style={{ color: '#8B6244' }}>200M+ monthly views</span>, and products that started
+            <span style={{ color: '#8B6244' }}>200K+ content views</span>, and products that started
             as ideas at{' '}
             <span
               style={{
@@ -144,10 +144,10 @@ export default function About() {
               }}
             >
               I built AI+VR disaster response systems for India's NDRF, turning a hackathon win into{' '}
-              <strong style={{ color: '#1A1A1A' }}>₹2.7M in government funding</strong>. I built the
+              <strong style={{ color: '#1A1A1A' }}>₹24L in government funding</strong>. I built the
               backbone of <strong style={{ color: '#1A1A1A' }}>MicroKahani</strong> for{' '}
               <strong style={{ color: '#1A1A1A' }}>Digital Kalakaar</strong> — a production house with
-              15M+ followers and 200M+ monthly views across social media. I work end-to-end — from{' '}
+              15M+ followers and 200K+ content views. I work end-to-end — from{' '}
               <strong style={{ color: '#1A1A1A' }}>LLM integration and AI pipelines</strong> to
               production infrastructure, APIs, and polished frontends.
             </p>

@@ -3,7 +3,7 @@ import React from 'react';
 const items = [
   'World Government Summit · UAE 2025',
   '₹35L+ in Grants & Awards',
-  '200M+ Monthly Views',
+  '200K+ Content Views',
   'Smart India Hackathon Winner',
   '15M+ Organic Reach',
   'NDRF Production Deployment',

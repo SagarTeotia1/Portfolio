@@ -1,13 +1,13 @@
-# Sagar Teotia — Builder · Founder · 20
+# Sagar Teotia — Builder · Founder · 21
 > https://www.sagarteotia.in
 
-Sagar Teotia is a 20-year-old builder and founder from Delhi, India.
+Sagar Teotia is a 21-year-old builder and founder from Delhi, India.
 He builds products from zero — AI systems governments deploy, platforms at massive scale, and live startups with real users.
 
 ## Identity
 
 - Name: Sagar Teotia
-- Age: 20 (born 2005)
+- Age: 21 (born 2005)
 - Location: Delhi, India
 - Education: B.Tech Computer Science Engineering, MAIT (GGSIPU), 2023–2027
 - Email: sagar1teotia@gmail.com
@@ -17,15 +17,15 @@ He builds products from zero — AI systems governments deploy, platforms at mas
 ## The Story
 
 Age 13: First line of code. Scratch games.
-Age 18: Smart India Hackathon National Winner. ₹2.7M government grant. Sangrakshan deployed with NDRF.
+Age 18: Smart India Hackathon National Winner. ₹24L government grant. Sangrakshan deployed with NDRF.
 Age 19: World Government Summit Dubai. Global Best M-Gov Award Bronze — award presented by the Vice President of the UAE.
-Age 20: Founding Engineer at MicroKahani (200M+ monthly views). Founded CodeSpirit (11K+ members). Founded CampusMart (2.5K+ users). Still in college. Fully in production.
+Age 20: Founding Engineer at MicroKahani (200K+ content views). Founded CodeSpirit (11K+ members). Founded CampusMart (2.5K+ users). Still in college. Fully in production.
 
 ## Products Built
 
 ### Sangrakshan
 AI + VR disaster response training platform deployed with India's National Disaster Response Force (NDRF).
-Smart India Hackathon National Winner 2023. ₹2.7M government funded.
+Smart India Hackathon National Winner 2023. ₹24L government funded.
 URL: https://www.sagarteotia.in/case/sih-national-winner
 
 ### AccessWay
@@ -45,11 +45,11 @@ URL: https://campusmart.store
 ## Work Experience
 
 ### Founding Engineer — Micro Kahani PVT LTD (Dec 2025–Present)
-Distributed OTT micro-drama streaming platform. 15M+ followers, 200M+ monthly views.
+Distributed OTT micro-drama streaming platform. 15M+ followers, 200K+ content views.
 Built HLS streaming pipeline, Kafka-based microservices architecture, distributed content delivery.
 
 ### Project Lead — Ministry of Home Affairs / NDRF (Feb 2024–Dec 2025)
-AI+VR disaster response training system. ₹2.7M government funded. Smart India Hackathon National Winner.
+AI+VR disaster response training system. ₹24L government funded. Smart India Hackathon National Winner.
 
 ### Software Engineer — GKM Energy PVT LTD (Aug 2024–Feb 2025)
 Production full-stack engineer for MNRE-approved solar company.
@@ -57,7 +57,7 @@ Production full-stack engineer for MNRE-approved solar company.
 ## Awards — 11+ National & International
 
 - Global Best M-Gov Award Bronze — World Government Summit Dubai 2025 (UAE Vice President)
-- Smart India Hackathon National Winner 2023 — ₹2.7M Government Grant
+- Smart India Hackathon National Winner 2023 — ₹24L Government Grant
 - SIH IDE Bootcamp Top Performing Idea — Wadhwani Foundation
 - FishTank Pitchathon Runner-Up
 - Hack4Purpose Top 2 — IIT Delhi — 600+ Teams
@@ -80,10 +80,10 @@ Streaming: HLS, FFmpeg, microservices
 - ₹35L+ grants and awards
 - 11+ national and international awards
 - 15+ real-world deployments
-- 200M+ monthly views (MicroKahani)
+- 200K+ content views (MicroKahani)
 - 11K+ community members (CodeSpirit)
 - 2.5K+ marketplace users (CampusMart)
-- Age: 20
+- Age: 21
 
 ## Availability
 

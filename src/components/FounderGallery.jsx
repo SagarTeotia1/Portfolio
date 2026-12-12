@@ -50,7 +50,7 @@ const galleryItems = [
     src: '/assets/Award1.jpeg',
     category: 'Award',
     caption: 'Smart India Hackathon — National Winner',
-    meta: '₹2.7M Government Funding Unlocked',
+    meta: '₹24L Government Funding Unlocked',
     size: 'small',
   },
   {
@@ -78,7 +78,7 @@ const galleryItems = [
     src: '/assets/Project 2.png',
     category: 'Product',
     caption: 'MICROKAHANI — OTT Micro-Drama Platform',
-    meta: '200M+ Monthly Views · 15M+ Followers',
+    meta: '200K+ Content Views · 15M+ Followers',
     size: 'large',
   },
   {
@@ -101,7 +101,7 @@ const CATEGORIES = ['All', 'Award', 'Product'];
 
 const SCALE_CALLOUTS = [
   { num: '₹35L+', label: 'Grants & Awards', sub: 'Across 3 years, 20 years old' },
-  { num: '200M+', label: 'Monthly Views', sub: 'MicroKahani OTT reach' },
+  { num: '200K+', label: 'Content Views', sub: 'MicroKahani OTT reach' },
   { num: '11+', label: 'National & Intl. Awards', sub: 'Hackathons, summits, govt.' },
   { num: '18', label: 'Age at First Win', sub: 'SIH National Winner' },
 ];

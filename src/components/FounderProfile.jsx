@@ -12,7 +12,7 @@ const signals = [
   {
     tag: 'Technical Sharpness',
     headline: 'Government-Grade Systems',
-    proof: 'Microservices on Kafka. AI + geospatial pipelines. HLS streaming infra for 200M+ monthly views. Built things that actually run in production for NDRF and UAE government evaluators.',
+    proof: 'Microservices on Kafka. AI + geospatial pipelines. HLS streaming infra for 200K+ content views. Built things that actually run in production for NDRF and UAE government evaluators.',
     metric: '15+ Real Deployments',
     dark: true,
   },
