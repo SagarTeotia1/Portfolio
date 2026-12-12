@@ -22,6 +22,11 @@ const timeline = [
     title: 'The Stage',
     desc: 'World Government Summit. Honored by the Vice President of UAE. MicroKahani launched — 200K+ content views.',
   },
+  {
+    year: '2026',
+    title: 'The Company',
+    desc: 'Founded Broll AI. 2,000+ creators and 20+ production houses. Took Doshhmukti from zero to 57K+ users.',
+  },
 ];
 
 const containerVariants = {
@@ -117,7 +122,7 @@ export default function About() {
               <strong style={{ color: '#1A1A1A' }}>Government of the UAE</strong> at the World
               Government Summit. Honored by the Vice President of UAE. Systems I built are deployed
               with the <strong style={{ color: '#1A1A1A' }}>Government of India</strong> and the
-              Ministry of Home Affairs. I'm still in my second year of university.
+              Ministry of Home Affairs. I'm in my final year of university.
             </p>
             <p
               style={{
@@ -143,7 +148,7 @@ export default function About() {
                 marginTop: 0,
               }}
             >
-              I built AI+VR disaster response systems for India's NDRF, turning a hackathon win into{' '}
+              Today I'm building <strong style={{ color: '#1A1A1A' }}>Broll AI</strong>, an AI video editor used by 2,000+ creators and 20+ production houses. I built AI+VR disaster response systems for India's NDRF, turning a hackathon win into{' '}
               <strong style={{ color: '#1A1A1A' }}>₹24L in government funding</strong>. I built the
               backbone of <strong style={{ color: '#1A1A1A' }}>MicroKahani</strong> for{' '}
               <strong style={{ color: '#1A1A1A' }}>Digital Kalakaar</strong> — a production house with
@@ -176,7 +181,7 @@ export default function About() {
             viewport={{ once: true }}
           >
             {[
-              { label: 'Open to', value: 'Internships · Founding-team roles · AI / Systems projects' },
+              { label: 'Open to', value: 'AI & backend engineering roles · Investor conversations' },
               { label: 'Studying', value: 'B.Tech CSE, MAIT · 2023–2027' },
             ].map((fact, i) => (
               <motion.div
@@ -282,7 +287,7 @@ export default function About() {
             viewport={{ once: true }}
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
               gap: '0',
             }}
           >

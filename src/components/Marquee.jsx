@@ -1,6 +1,9 @@
 import React from 'react';
 
 const items = [
+  'Founder · Broll AI',
+  '2,000+ Creators on Broll',
+  '57K+ Users on Doshhmukti',
   'World Government Summit · UAE 2025',
   '₹35L+ in Grants & Awards',
   '200K+ Content Views',

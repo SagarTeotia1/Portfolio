@@ -188,7 +188,7 @@ export default function HeroSection() {
               lineHeight: '1.5',
               letterSpacing: '-0.01em',
             }}>
-              Still in college. Already shipping AI infrastructure and products with governments and companies worldwide.
+              Founder of Broll AI. Still in college, already shipping AI products used by creators, studios and governments.
             </p>
           </motion.div>
 

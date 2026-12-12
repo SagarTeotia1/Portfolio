@@ -23,6 +23,14 @@ Age 20: Founding Engineer at MicroKahani (200K+ content views). Founded CodeSpir
 
 ## Products Built
 
+### Broll AI
+Founder. AI video editor: raw footage in, first cut out. 2,000+ creators and 20+ production houses.
+URL: https://trybroll.com
+
+### Doshhmukti
+Commerce platform built from zero. 57K+ active users in India in 3 months.
+URL: https://doshmukti.com
+
 ### Sangrakshan
 AI + VR disaster response training platform deployed with India's National Disaster Response Force (NDRF).
 Smart India Hackathon National Winner 2023. ₹24L government funded.
