@@ -1,24 +1,97 @@
-# Sagar Teotia, founder of Broll AI
+# Sagar Teotia — Builder · Founder · 20
 > https://www.sagarteotia.in
 
-Sagar Teotia is a 21-year-old founder and engineer from Delhi, India.
+Sagar Teotia is a 20-year-old builder and founder from Delhi, India.
+He builds products from zero — AI systems governments deploy, platforms at massive scale, and live startups with real users.
 
-## Broll AI (Broll Technologies Private Limited)
-AI video editor: raw footage in, finished cut out. https://trybroll.com
-2,000+ creators and 20+ production houses in 6 months, organic and inbound. Users in India, the US, France, Spain and beyond.
+## Identity
 
-## Doshhmukti
-Online store built from zero. 57,000 active users in India in its first 3 months. https://doshmukti.com
+- Name: Sagar Teotia
+- Age: 20 (born 2005)
+- Location: Delhi, India
+- Education: B.Tech Computer Science Engineering, MAIT (GGSIPU), 2023–2027
+- Email: sagar1teotia@gmail.com
+- Website: https://www.sagarteotia.in
+- GitHub: https://github.com/SagarTeotia1
 
-## Experience
-- Founding Engineer, MicroKahani (Dec 2025 to present)
-- Project Lead, Ministry of Home Affairs / NDRF (Dec 2023 to Dec 2025)
-- Software Engineer Intern, GKM Energy (Dec 2024 to Apr 2025)
+## The Story
 
-## Recognition
-- Global Best M-Gov Award, Bronze, World Government Summit 2025
-- Smart India Hackathon 2023 national winner, ₹24L government grant
-- ₹35L+ in grants and awards, 11+ recognitions
+Age 13: First line of code. Scratch games.
+Age 18: Smart India Hackathon National Winner. ₹2.7M government grant. Sangrakshan deployed with NDRF.
+Age 19: World Government Summit Dubai. Global Best M-Gov Award Bronze — award presented by the Vice President of the UAE.
+Age 20: Founding Engineer at MicroKahani (200M+ monthly views). Founded CodeSpirit (11K+ members). Founded CampusMart (2.5K+ users). Still in college. Fully in production.
 
-## Contact
-sagar1teotia@gmail.com
+## Products Built
+
+### Sangrakshan
+AI + VR disaster response training platform deployed with India's National Disaster Response Force (NDRF).
+Smart India Hackathon National Winner 2023. ₹2.7M government funded.
+URL: https://www.sagarteotia.in/case/sih-national-winner
+
+### AccessWay
+AI-driven accessibility platform with crowdsourced validation and AR navigation for differently-abled users.
+Global Best M-Gov Award Bronze — World Government Summit Dubai 2025.
+URL: https://www.sagarteotia.in/case/wgs-dubai-2025
+
+### CodeSpirit
+Student tech community. 11K+ members across campuses. Peer-led workshops, build challenges, open source.
+URL: https://codespirit.in
+
+### CampusMart
+Live student marketplace for second-hand books and essentials.
+2.5K+ users, 1K+ transactions, 3 colleges. Built with Next.js, Node.js, MongoDB, Redis, Azure.
+URL: https://campusmart.store
+
+## Work Experience
+
+### Founding Engineer — Micro Kahani PVT LTD (Dec 2025–Present)
+Distributed OTT micro-drama streaming platform. 15M+ followers, 200M+ monthly views.
+Built HLS streaming pipeline, Kafka-based microservices architecture, distributed content delivery.
+
+### Project Lead — Ministry of Home Affairs / NDRF (Feb 2024–Dec 2025)
+AI+VR disaster response training system. ₹2.7M government funded. Smart India Hackathon National Winner.
+
+### Software Engineer — GKM Energy PVT LTD (Aug 2024–Feb 2025)
+Production full-stack engineer for MNRE-approved solar company.
+
+## Awards — 11+ National & International
+
+- Global Best M-Gov Award Bronze — World Government Summit Dubai 2025 (UAE Vice President)
+- Smart India Hackathon National Winner 2023 — ₹2.7M Government Grant
+- SIH IDE Bootcamp Top Performing Idea — Wadhwani Foundation
+- FishTank Pitchathon Runner-Up
+- Hack4Purpose Top 2 — IIT Delhi — 600+ Teams
+- Scale+91 Top 3 — 5000+ Teams
+- BITBOX 4.0 Best All-Freshers Team — GDSC JIIT
+- Haryana Police Hackathon Top 10
+Total: ₹35L+ in grants and awards
+
+## Tech Stack
+
+Backend: Node.js, Fastify, Express, Python
+Frontend: React, Next.js, React Native, TypeScript
+Databases: PostgreSQL, MongoDB, Redis
+Infrastructure: Docker, AWS, Google Cloud, Azure, Apache Kafka
+AI/ML: LLM Integration, RAG Pipelines, Generative AI, Gemini, OpenAI
+Streaming: HLS, FFmpeg, microservices
+
+## Numbers
+
+- ₹35L+ grants and awards
+- 11+ national and international awards
+- 15+ real-world deployments
+- 200M+ monthly views (MicroKahani)
+- 11K+ community members (CodeSpirit)
+- 2.5K+ marketplace users (CampusMart)
+- Age: 20
+
+## Availability
+
+Open to: AI-integrated roles, backend-heavy engineering, end-to-end product work, co-founder conversations, high-impact collaborations.
+Contact: sagar1teotia@gmail.com
+
+## Optional: Full detail pages
+
+- https://www.sagarteotia.in/case/sih-national-winner
+- https://www.sagarteotia.in/case/wgs-dubai-2025
+- https://www.sagarteotia.in/sitemap.xml
