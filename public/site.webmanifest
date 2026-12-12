@@ -1,11 +1,11 @@
 {
-  "name": "Sagar Teotia — Full Stack AI Engineer",
+  "name": "Sagar Teotia",
   "short_name": "Sagar Teotia",
-  "description": "Portfolio of Sagar Teotia, Full Stack AI Engineer from India. NDRF · MicroKahani · World Government Summit.",
+  "description": "Sagar Teotia, founder of Broll AI.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FAF8F2",
-  "theme_color": "#FAF8F2",
+  "background_color": "#14161b",
+  "theme_color": "#14161b",
   "lang": "en-US",
   "categories": ["portfolio", "technology", "developer"],
   "icons": [
