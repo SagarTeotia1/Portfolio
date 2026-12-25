@@ -50,6 +50,10 @@ Live student marketplace for second-hand books and essentials.
 2.5K+ users, 1K+ transactions, 3 colleges. Built with Next.js, Node.js, MongoDB, Redis, Azure.
 URL: https://campusmart.store
 
+### Rich Sheru Bhai (Sheru Bhai Life Simulation 3D)
+Free 3D life simulator set in an Indian city, playable in the browser. Built with three.js.
+URL: https://sherubhailife.sagarteotia.in/
+
 ## Work Experience
 
 ### Founding Engineer — Micro Kahani PVT LTD (Dec 2025–Present)

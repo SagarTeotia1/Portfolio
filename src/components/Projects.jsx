@@ -107,11 +107,24 @@ const projects = [
     link: null,
     images: ['/assets/Project 4.png'],
   },
+  {
+    num: '06',
+    slug: 'rich-sheru-bhai',
+    name: 'RICH SHERU BHAI',
+    tagline: '3D Browser Game',
+    desc: 'Free 3D life simulator set in an Indian city. Start with ₹1,500 and a motorbike, deliver chai, buy shops and SUVs, and end up owning a haveli.',
+    impact: 'Free · Plays in the Browser',
+    stack: ['three.js', 'JavaScript', 'WebGL', 'Swift', 'Android'],
+    org: 'sherubhailife.sagarteotia.in',
+    bg: '#FFFFFF',
+    link: 'https://sherubhailife.sagarteotia.in/',
+    images: ['/media/rich-sheru-bhai.webp'],
+  },
 ];
 
 const hackathonProjects = [
   {
-    num: '06',
+    num: '07',
     name: 'HEAL-O-VERSE',
     tagline: 'Metaverse Doctor Consultancy',
     desc: 'VR platform for immersive doctor consultations and intern training. MediaPipe-powered physiotherapy posture tracking, metaverse waiting rooms, and multi-language support.',
@@ -122,7 +135,7 @@ const hackathonProjects = [
     link: null,
   },
   {
-    num: '07',
+    num: '08',
     name: 'PATHSHALA',
     tagline: 'XR Learning Mobile App',
     desc: 'Smartphone-first XR education for inclusive learners. Offline AI tutors via Gemini, headset-free AR STEM labs, neuro-inclusive UI with dyslexic-friendly fonts and high contrast.',
@@ -133,7 +146,7 @@ const hackathonProjects = [
     link: null,
   },
   {
-    num: '08',
+    num: '09',
     name: 'NAV YUVA CHETNA',
     tagline: 'Anti-Drug Abuse Metaverse',
     desc: 'Metaverse platform combating drug abuse through AR content blocking, VR decision-making games, AI humanoid counseling avatars, and Web3-powered anonymous support chat.',
@@ -144,7 +157,7 @@ const hackathonProjects = [
     link: null,
   },
   {
-    num: '09',
+    num: '10',
     name: 'CRYPTXCHANGE',
     tagline: 'DeFi Platform + Metaverse Hub',
     desc: 'Decentralized crypto exchange with AI fraud detection, smart contract token swaps, AI-driven investment insights, and a beginner-friendly metaverse EdTech learning hub.',
@@ -155,7 +168,7 @@ const hackathonProjects = [
     link: null,
   },
   {
-    num: '10',
+    num: '11',
     name: 'BHARATVERSE',
     tagline: 'Cultural Heritage Metaverse',
     desc: 'Virtual tours of Indian heritage sites with AI companion "Disha" for cultural insights, gamified eco-sustainability challenges, and customizable avatars in traditional attire.',
@@ -166,7 +179,7 @@ const hackathonProjects = [
     link: null,
   },
   {
-    num: '11',
+    num: '12',
     name: 'WAVEWISE',
     tagline: 'Ocean Literacy Platform',
     desc: 'Gamified ocean conservation education with real-time multiplayer cleanup games, AI-powered sustainability tips assistant, and expert-led conservation webinars.',
@@ -177,7 +190,7 @@ const hackathonProjects = [
     link: 'https://wave-wise.vercel.app',
   },
   {
-    num: '12',
+    num: '13',
     name: 'HERBAL-REET',
     tagline: 'Ayurvedic Metaverse',
     desc: 'Explore 3D medicinal plants in metaverse with AI-guided botany, AR plant visualization, yoga sessions with real-time posture feedback, and gamified certifications.',
@@ -188,7 +201,7 @@ const hackathonProjects = [
     link: 'https://herbal-reet.vercel.app',
   },
   {
-    num: '13',
+    num: '14',
     name: 'VIDYALAYA',
     tagline: 'Gamified EdTech Metaverse',
     desc: 'Metaverse EdTech platform with AR/VR classrooms, adaptive learning pathways, multiplayer quizzes, 3D virtual science labs, and cross-device compatibility.',
@@ -199,7 +212,7 @@ const hackathonProjects = [
     link: null,
   },
   {
-    num: '14',
+    num: '15',
     name: 'HERITAGÉSPHERE',
     tagline: 'Cultural Preservation Platform',
     desc: 'Metaverse platform for virtual heritage tours and artisan support. Blockchain rewards for eco-actions, AR historical overlays on monuments, and artisan marketplace.',
@@ -210,7 +223,7 @@ const hackathonProjects = [
     link: null,
   },
   {
-    num: '15',
+    num: '16',
     name: 'WISEWASTE',
     tagline: 'Circular Economy Platform',
     desc: 'Community-driven app to reduce waste through AR-guided composting tutorials, NGO partnership dashboards, and tokenized incentive rewards for eco-actions.',
@@ -221,7 +234,7 @@ const hackathonProjects = [
     link: null,
   },
   {
-    num: '16',
+    num: '17',
     name: 'LOGIGREEN',
     tagline: 'Sustainable Logistics Platform',
     desc: 'AI-driven logistics optimization for eco-friendly packaging and route planning. AR-guided packaging simulations and sustainability certification system for businesses.',
@@ -232,7 +245,7 @@ const hackathonProjects = [
     link: null,
   },
   {
-    num: '17',
+    num: '18',
     name: 'SAARTHI',
     tagline: 'Offline-First EdTech',
     desc: 'Multilingual education app for underserved communities. Offline STEM courses, NGO-sponsored device donation program, and gamified regional content in local languages.',
@@ -781,7 +794,7 @@ export default function Projects() {
             }}
           >
             <span>{showAll ? '↑' : '↓'}</span>
-            <span>{showAll ? 'SHOW LESS' : `VIEW ALL 17 PROJECTS`}</span>
+            <span>{showAll ? 'SHOW LESS' : `VIEW ALL 18 PROJECTS`}</span>
           </motion.button>
         </motion.div>
       </div>

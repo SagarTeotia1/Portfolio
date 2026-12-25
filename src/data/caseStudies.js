@@ -149,6 +149,26 @@ export const awards = [
 
 export const projects = [
   {
+    slug: 'rich-sheru-bhai',
+    type: 'Game',
+    num: '06',
+    name: 'RICH SHERU BHAI',
+    title: 'RICH SHERU BHAI',
+    subtitle: 'Sheru Bhai Life Simulation 3D',
+    tagline: '3D Browser Game',
+    org: 'sherubhailife.sagarteotia.in',
+    year: '2026',
+    desc: 'A free 3D life simulator set in an Indian city. Start with ₹1,500 and a motorbike, deliver chai, buy shops and end up owning a haveli.',
+    detail: `Rich Sheru Bhai is a free 3D life simulator that runs in the browser. You play Sheru Bhai, a white lion who arrives in an Indian city with ₹1,500 and a motorbike. You deliver chai, buy six properties, collect SUVs, count cash by hand and take on a rival called Kaalia Seth.\n\nIt is built with three.js. The city has 49 blocks with traffic and pedestrians, and the game adjusts its graphics quality to suit the device. It works with touch or a keyboard, in English and Hinglish, with no account, ads or tracking.\n\nIt is an independent fan game. iPhone and Android versions are in development.`,
+    impact: 'Free · Plays in the Browser',
+    bg: '#EDE6D3',
+    textColor: '#1A1A1A',
+    accentColor: '#8B6244',
+    images: ['/media/rich-sheru-bhai.webp'],
+    stack: ['three.js', 'JavaScript', 'WebGL', 'Swift', 'Android'],
+    link: 'https://sherubhailife.sagarteotia.in/',
+  },
+  {
     slug: 'broll',
     type: 'Project',
     num: '02',

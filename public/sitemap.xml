@@ -10,56 +10,6 @@
     <priority>1.0</priority>
   </url>
 
-  <!-- ── Homepage anchor sections ── -->
-  <url>
-    <loc>https://www.sagarteotia.in/#about</loc>
-    <lastmod>2026-05-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.sagarteotia.in/#recognition</loc>
-    <lastmod>2026-05-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-
-  <url>
-    <loc>https://www.sagarteotia.in/#ventures</loc>
-    <lastmod>2026-05-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-
-  <url>
-    <loc>https://www.sagarteotia.in/#experience</loc>
-    <lastmod>2026-05-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.sagarteotia.in/#projects</loc>
-    <lastmod>2026-05-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.sagarteotia.in/#stack</loc>
-    <lastmod>2026-05-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.sagarteotia.in/#contact</loc>
-    <lastmod>2026-05-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
   <!-- ── Case Studies — Awards ── -->
   <url>
     <loc>https://www.sagarteotia.in/case/wgs-dubai-2025</loc>
@@ -182,21 +132,7 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- ── Redirect slugs (included so crawlers discover and follow the canonical) ── -->
-  <url>
-    <loc>https://www.sagarteotia.in/case/sangrakshan</loc>
-    <lastmod>2026-05-19</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://www.sagarteotia.in/case/accessway</loc>
-    <lastmod>2026-05-19</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
   <url><loc>https://www.sagarteotia.in/case/broll</loc></url>
   <url><loc>https://www.sagarteotia.in/case/doshhmukti</loc></url>
+  <url><loc>https://www.sagarteotia.in/case/rich-sheru-bhai</loc></url>
 </urlset>
